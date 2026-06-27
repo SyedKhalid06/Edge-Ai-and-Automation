@@ -1,0 +1,57 @@
+# ============================================================
+#  iSpices Ad Video Pipeline  -  CONFIG (EXAMPLE)
+#  Copy this file to  config.yaml  and edit it.
+#  config.yaml is gitignored so your real Kling keys never get committed.
+#  Then run:  python run_pipeline.py
+# ============================================================
+
+# ---- 1. WHAT IS THE AD ABOUT ----
+product:
+  name: "Green Cardamom"          # e.g. Green Cardamom, Black Pepper, Cardamom 8mm
+  origin: "Kerala, India"
+  brand: "iSpices"
+
+# ---- 2. AD FORMAT ----
+ad:
+  length_seconds: 15              # 15 or 30
+  style: "cinematic realism"      # cinematic realism | stylized vibrant | warm earthy artisanal
+  aspect_ratio: "9:16"            # 9:16 for Reels/Stories
+  # storyboard: "exporter_10s"    # uncomment for the 4-shot 10s B2B hook ad
+
+# ---- 3. MESSAGE ----
+message:
+  cta_text: "DM us for samples & live pricing"
+  target_market: "Gulf & global cardamom importers"
+
+# ---- 4. YOUR FACILITY PHOTOS  (optional but recommended) ----
+# Put your real photos in the 'input_photos' folder and list the file names.
+# Leave a value blank ("") to let Kling generate that shot from text only.
+photos:
+  farm:        "farm.jpg"          # cardamom plantation
+  drier:       "drier.jpg"         # drying trays / drier
+  grading:     "grading.jpg"       # your grading machine
+  sorting:     "sorting.jpg"       # your sorting machine
+  handpicking: "handpicking.jpg"   # hands sorting pods
+  hero:        ""                  # finished product hero shot (blank = AI generates)
+
+# ---- 5. BRANDING FOR THE FINISHED VIDEO ----
+branding:
+  logo_file: "logo.png"           # your iSpices logo (PNG with transparency), in input_photos/
+  music_file: "music.mp3"         # background track, in input_photos/  (blank = silent)
+  stage_labels: true              # show small text labels per stage (Farm, Sun-Dried, etc.)
+  primary_color: "#1F3A5F"        # caption / accent colour
+  accent_color: "#B8861B"
+
+# ---- 6. KLING API  (required for full automation) ----
+# Get these from your Kling API account. Keep your real config.yaml private.
+kling:
+  access_key: "PUT_YOUR_KLING_ACCESS_KEY_HERE"
+  secret_key: "PUT_YOUR_KLING_SECRET_KEY_HERE"
+  model: "kling-v1-6"             # video model version
+  mode: "pro"                     # std | pro
+  clip_seconds: 5                 # length Kling generates per shot (trimmed in edit)
+
+# ---- 7. OUTPUT ----
+output:
+  folder: "output"
+  filename: "iSpices_ad"          # final file -> output/iSpices_ad.mp4

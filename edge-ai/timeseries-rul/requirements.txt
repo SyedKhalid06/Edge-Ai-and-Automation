@@ -1,0 +1,8 @@
+torch
+numpy
+pandas
+matplotlib
+# Optional, only for the full INT8 TFLite export leg in edge_export.py:
+# tensorflow
+# onnx
+# onnx-tf

@@ -1,0 +1,3 @@
+torch
+numpy
+# Training is much faster on a CUDA GPU (e.g. Google Colab), but runs on CPU too.

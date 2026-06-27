@@ -1,0 +1,3 @@
+pyyaml
+pyjwt
+# Plus: ffmpeg installed on your system and available on PATH (not a pip package).
